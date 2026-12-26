@@ -1,21 +1,28 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Damir Issakov — Software Engineering · Mobile · Backend · Web" />
+  <img src="assets/header.svg" alt="Damir Issakov — Software Engineering · Mobile · Backend · Web" width="100%" />
 </p>
 
 <p align="center">
-  <b>Русский</b> · <a href="README.en.md">English</a> · <a href="https://github.com/drissakov?tab=repositories">Все репозитории</a>
+  Русский · <a href="README.en.md">English</a> · <a href="https://github.com/drissakov?tab=repositories">Все репозитории</a>
 </p>
 
 <table>
 <tr>
-<td width="38%" valign="middle">
-  <img src="assets/damir.png" width="330" alt="Damir Issakov за ноутбуком" />
+<td width="140">
+  <img src="assets/damir.png" alt="Damir Issakov за ноутбуком" width="120" />
 </td>
-<td valign="middle">
-  <h2>Привет, я Дамир</h2>
-  <p>Студент <b>Software Engineering</b> в <b>Astana IT University</b>.</p>
-  <p>Создаю Android-приложения, серверные API и веб-интерфейсы. В моих проектах — личные финансы, городское планирование, онлайн-запись, образовательные инструменты и игры.</p>
-  <p><b>Kotlin · Go · Java · Python · TypeScript</b></p>
+<td>
+
+## Привет, я Дамир
+
+Студент Software Engineering в **Astana IT University**.
+
+Создаю Android-приложения, серверные API и веб-интерфейсы. В моих проектах — личные финансы, городское планирование, онлайн-запись, инструменты для живых мероприятий и образовательные игры.
+
+`Kotlin` · `Go` · `Java` · `Python` · `TypeScript`
+
+🟢 **Открыт к стажировке** — Android / Backend / Full-stack. Пишите: Telegram **[@dgsq1](https://t.me/dgsq1)** · [LinkedIn](https://www.linkedin.com/in/damir-issakov-00573436b/) · [email](mailto:isakovdamirforwca@gmail.com)
+
 </td>
 </tr>
 </table>
@@ -34,6 +41,20 @@
 
 **Стек:** `Kotlin` `Jetpack Compose` `Material 3` `Coroutines / StateFlow` `Room` `Retrofit / OkHttp` · `Go` `Gin` `GORM` `PostgreSQL` · `Docker` `Caddy` `GitHub Actions`
 
+### [CubeDiploma Studio](https://github.com/drissakov/cube-diploma-studio)
+
+**Инструмент для реальных соревнований · Web + Windows · В проде**
+
+Веб-приложение и версия для Windows, которые генерируют сертификаты участников и волонтёров, призовые дипломы и именные бейджи для соревнований по спидкубингу (World Cube Association). Используется на реальных турнирах, а не только как учебный пример.
+
+- Массовая генерация PDF из CSV-списков участников — с ручным редактированием и бланками без имён для печати на месте.
+- Автоматическая раскладка бейджей на листах A4 с учётом полей, зазоров и поворота на 90°.
+- Автодеплой веб-версии через Cloudflare Workers Builds на каждый push в `main` (`npm test && npm run build` → `wrangler deploy`); отдельная сборка под Windows через PyInstaller.
+
+**Стек:** `JavaScript` `Vite` `Cloudflare Workers` · `Python` `PyInstaller` · PDF- и layout-движок собственной разработки
+
+[Открыть студию ↗](https://cube-diploma-studio.queueless.workers.dev/)
+
 ### [QueueLess](https://github.com/drissakov/QueueLess)
 
 **Онлайн-запись для малого бизнеса · В разработке**
@@ -41,7 +62,6 @@
 Основа SaaS для записи на услуги. Сейчас реализованы адаптивный лендинг, endpoint проверки доступности и конфигурация развёртывания на Cloudflare Workers. Подготовлены клиенты базы данных и заготовка Better Auth; авторизация и бронирования — следующие этапы.
 
 **Интерфейс:** `Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `shadcn/ui` `Radix`
-
 **Серверная основа и инфраструктура:** `Neon PostgreSQL` `Drizzle ORM` `Better Auth` `Zod` `OpenNext` `Cloudflare Workers`
 
 [Открыть лендинг ↗](https://queueless.queueless.workers.dev)
@@ -86,7 +106,7 @@
 
 **Киберспортивный сайт · Командный учебный проект**
 
-Адаптивный frontend-прототип из шести страниц: события, команды, игроки, демонстрационные рейтинги и сообщество. Мобильное меню и карусель работают средствами CSS. Мой вклад — **главная страница и раздел событий**.
+Адаптивный frontend-прототип из шести страниц: события, команды, игроки, демонстрационные рейтинги и сообщество. Мобильное меню и карусель работают средствами CSS. Мой вклад — главная страница и раздел событий.
 
 **Стек:** `HTML5` `CSS3` `Bootstrap 5.3` `Flexbox` `CSS Grid` · Статический сайт без backend.
 
@@ -94,7 +114,7 @@
 
 **Учебник и практикум по веб-разработке**
 
-Русскоязычный помощник для подготовки к защите веб-проекта: **32 темы, 12 вопросов самопроверки и 36 ответов для защиты**. Интерактивные примеры Flexbox и Grid, разбор EsportsHub, словарь и версия для печати. Работает офлайн; интерактивность построена на CSS.
+Русскоязычный помощник для подготовки к защите веб-проекта: 32 темы, 12 вопросов самопроверки и 36 ответов для защиты. Интерактивные примеры Flexbox и Grid, разбор EsportsHub, словарь и версия для печати. Работает офлайн; интерактивность построена на CSS.
 
 **Стек:** `HTML5` `CSS3` `Flexbox` `CSS Grid` `:has()` `details / summary` · Без JavaScript и внешних зависимостей.
 
@@ -104,7 +124,7 @@
 
 Игра с графическим интерфейсом: против компьютерного соперника со случайным выбором ходов или вдвоём на одном компьютере. Ручная расстановка и поворот кораблей, проверка попаданий и победы, история ходов в JSON и CSV.
 
-Мой вклад — **компьютерный соперник, работа с файлами, модульные тесты, регулярные выражения, декораторы и генераторы, интеграция GUI**.
+Мой вклад — компьютерный соперник, работа с файлами, модульные тесты, регулярные выражения, декораторы и генераторы, интеграция GUI.
 
 **Стек:** `Python` `Tkinter` `unittest` `JSON` `CSV`
 
@@ -119,25 +139,13 @@
 ## Технологии в моих проектах
 
 | Направление | Технологии |
-| :--- | :--- |
+|---|---|
 | **Android** | Kotlin, Jetpack Compose, Material 3, Coroutines, Room, Retrofit |
 | **Backend** | Go, Gin, GORM; Java, Spring Boot, JDBC; Python, Django, FastAPI, Pydantic |
 | **Web** | JavaScript, TypeScript, Next.js, React, Vite, Tailwind CSS, HTML, CSS, Bootstrap |
 | **Данные и API** | PostgreSQL, Supabase, PostGIS, pgvector, Neon, Drizzle ORM, REST, OpenAPI, JSON, CSV |
 | **Карты и AI** | OpenStreetMap, 2GIS MapGL, OpenAI API / Responses, Google Cloud Translation |
 | **Desktop и тесты** | Python, Tkinter, unittest, pytest, Vitest, Testing Library |
-| **Инструменты и развёртывание** | Git, Gradle, Maven, Docker, Docker Compose, Caddy, GitHub Actions, Cloudflare Workers, Render |
+| **Инструменты и развёртывание** | Git, Gradle, Maven, Docker, Docker Compose, Caddy, GitHub Actions, Cloudflare Workers, Render, PyInstaller |
 
-<details>
-<summary><b>Остальные репозитории</b></summary>
-
-| Репозиторий | Состояние |
-| :--- | :--- |
-| [aituoop](https://github.com/drissakov/aituoop) | Пока пустой: исходный код и стек не опубликованы. |
-| [universityoop](https://github.com/drissakov/universityoop) | Пока пустой: исходный код и стек не опубликованы. |
-
-</details>
-
-<p align="center">
-  <sub>Damir Issakov · <a href="https://github.com/drissakov">@drissakov</a> · Astana IT University</sub>
-</p>
+<sub>Damir Issakov · <a href="https://github.com/drissakov">@drissakov</a> · Astana IT University</sub>
